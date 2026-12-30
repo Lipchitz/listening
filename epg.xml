@@ -72,14 +72,6 @@
     <display-name>ABC News Live</display-name>
     <icon src="https://cdn.broadcastatlas.com/logos/81604b3d73949ed5406c8abcd009156b8501d80d63cc41366783db9fd9a79a81.webp" />
   </channel>
-<programme start="20261230183000 +0630" stop="20261230193000 +0630" channel="CNNHeadlines.us@SD">
-    <title>CNN Headline Express</title>
-    <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230233000 +0630" channel="CNNHeadlines.us@SD">
-    <title>CNN Headline Express</title>
-    <desc>The biggest headlines and most buzzworthy stories with live updates throughout the day.</desc>
-  </programme>
 <programme start="20261231033000 +0630" stop="20261231043000 +0630" channel="CNNHeadlines.us@SD">
     <title>Amazing Pulse: Little Wonders</title>
     <desc>From adorable kids to lovable animals, celebrate the little moments that bring big smiles in stories from across the country.</desc>
@@ -115,26 +107,6 @@
 <programme start="20261231203000 +0630" stop="20261231213000 +0630" channel="CNNHeadlines.us@SD">
     <title>American Pulse: Unusual Suspects</title>
     <desc>Shocking crimes, unusual investigations and unexpected twists. Explore some of the most fascinating crime stories across America and the astonishing details that made headlines.</desc>
-  </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="NBCNewsNOW.us@SD">
-    <title>12 Minutes on Elm Street</title>
-    <desc>A 64-year-old man is charged with murder after shooting two unarmed teenagers who broke into his home.</desc>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="NBCNewsNOW.us@SD">
-    <title>Early Today</title>
-    <desc>Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.</desc>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230193000 +0630" channel="NBCNewsNOW.us@SD">
-    <title>NBC News NOW</title>
-    <desc>Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230203000 +0630" channel="NBCNewsNOW.us@SD">
-    <title>NBC News NOW</title>
-    <desc>Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230223000 +0630" channel="NBCNewsNOW.us@SD">
-    <title>Current With Christine Romans</title>
-    <desc>Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.</desc>
   </programme>
 <programme start="20261230233000 +0630" stop="20261231003000 +0630" channel="NBCNewsNOW.us@SD">
     <title>NBC News Daily With Vicky Nguyen</title>
@@ -219,31 +191,6 @@
 <programme start="20270101043000 +0630" stop="20270101063000 +0630" channel="NBCNewsNOW.us@SD">
     <title>Hallie Jackson NOW</title>
     <desc>Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
-  </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="FoxNewsChannel.us@SD">
-    <title>Fox News @ Night</title>
-    <desc>Host Trace Gallagher</desc>
-    <category>News/Current Affairs</category>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230173000 +0630" channel="FoxNewsChannel.us@SD">
-    <title>Fox &amp; Friends First</title>
-    <desc>Hosts Chanley Painter &amp; Nate Foy</desc>
-    <category>News/Current Affairs</category>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230203000 +0630" channel="FoxNewsChannel.us@SD">
-    <title>Fox &amp; Friends</title>
-    <desc>Hosts Lawrence Jones, Griff Jenkins &amp; Lara Trump</desc>
-    <category>News/Current Affairs</category>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230223000 +0630" channel="FoxNewsChannel.us@SD">
-    <title>America&apos;s Newsroom</title>
-    <desc>Hosts Bill Melugin &amp; Gillian Turner</desc>
-    <category>News/Current Affairs</category>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230233000 +0630" channel="FoxNewsChannel.us@SD">
-    <title>The Faulkner Focus</title>
-    <desc>Host Molly Line</desc>
-    <category>News/Current Affairs</category>
   </programme>
 <programme start="20261230233000 +0630" stop="20261231003000 +0630" channel="FoxNewsChannel.us@SD">
     <title>Outnumbered</title>
@@ -395,47 +342,45 @@
     <desc>Hosts The Cast</desc>
     <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="CCTV13.cn@SD">
-    <title>新闻直播间</title>
+<programme start="20270101103000 +0630" stop="20270101113000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>Jimmy Failla’s All-American</title>
+    <desc>New Year’s Bash</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230173000 +0630" channel="CCTV13.cn@SD">
-    <title>共同关注</title>
+<programme start="20270101113000 +0630" stop="20270101123000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>A New Year with Kat &amp; Tyrus</title>
+    <desc>Hosts Kat Timpf &amp; Tyrus</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230180235 +0630" channel="CCTV13.cn@SD">
-    <title>新闻联播</title>
+<programme start="20270101123000 +0630" stop="20270101133000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>Who Can Forget 2026?</title>
+    <desc>Who Can Forget 2026?</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230180235 +0630" stop="20261230181010 +0630" channel="CCTV13.cn@SD">
-    <title>天气预报</title>
+<programme start="20270101133000 +0630" stop="20270101143000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>The Five</title>
+    <desc>Hosts The Cast</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230181010 +0630" stop="20261230183000 +0630" channel="CCTV13.cn@SD">
-    <title>焦点访谈</title>
+<programme start="20270101143000 +0630" stop="20270101153000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>Jimmy Failla’s All-American</title>
+    <desc>New Year’s Bash</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230183000 +0630" stop="20261230193000 +0630" channel="CCTV13.cn@SD">
-    <title>东方时空</title>
+<programme start="20270101153000 +0630" stop="20270101163000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>A New Year with Kat &amp; Tyrus</title>
+    <desc>Hosts Kat Timpf &amp; Tyrus</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230193000 +0630" stop="20261230200000 +0630" channel="CCTV13.cn@SD">
-    <title>新闻联播</title>
+<programme start="20270101163000 +0630" stop="20270101173000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>The Five</title>
+    <desc>Hosts The Cast</desc>
+    <category>News/Current Affairs</category>
   </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="CCTV13.cn@SD">
-    <title>新闻1+1</title>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="CCTV13.cn@SD">
-    <title>国际时讯</title>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="CCTV13.cn@SD">
-    <title>环球视线</title>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230222900 +0630" channel="CCTV13.cn@SD">
-    <title>24小时</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230233000 +0630" channel="CCTV13.cn@SD">
-    <title>午夜新闻</title>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261230235100 +0630" channel="CCTV13.cn@SD">
-    <title>新闻直播间</title>
-  </programme>
-<programme start="20261230235100 +0630" stop="20261231000700 +0630" channel="CCTV13.cn@SD">
-    <title>焦点访谈</title>
+<programme start="20270101173000 +0630" stop="20270101203000 +0630" channel="FoxNewsChannel.us@SD">
+    <title>Fox &amp; Friends</title>
+    <desc>Hosts Rachel Campos-Duffy, Joey Jones &amp; Charlie Hurt</desc>
+    <category>News/Current Affairs</category>
   </programme>
 <programme start="20261231000700 +0630" stop="20261231003000 +0630" channel="CCTV13.cn@SD">
     <title>法治在线</title>
@@ -566,53 +511,38 @@
 <programme start="20270101073000 +0630" stop="20270101083000 +0630" channel="CCTV13.cn@SD">
     <title>新闻直播间</title>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk Box Europe</title>
+<programme start="20270101083000 +0630" stop="20270101093000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Morning Call</title>
+<programme start="20270101093000 +0630" stop="20270101103000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Morning Call</title>
+<programme start="20270101103000 +0630" stop="20270101110400 +0630" channel="CCTV13.cn@SD">
+    <title>新闻30分</title>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101110400 +0630" stop="20270101113000 +0630" channel="CCTV13.cn@SD">
+    <title>法治在线</title>
   </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101113000 +0630" stop="20270101123000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101123000 +0630" stop="20270101133000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101133000 +0630" stop="20270101143000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230193000 +0630" stop="20261230200000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101143000 +0630" stop="20270101153000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="CNBCEurope.uk@SD">
-    <title>US Squawk Box</title>
+<programme start="20270101153000 +0630" stop="20270101163000 +0630" channel="CCTV13.cn@SD">
+    <title>新闻直播间</title>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
+<programme start="20270101163000 +0630" stop="20270101173000 +0630" channel="CCTV13.cn@SD">
+    <title>共同关注</title>
   </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230220000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Squawk on the Street</title>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="CNBCEurope.uk@SD">
-    <title>Fast Money Halftime Report</title>
+<programme start="20270101173000 +0630" stop="20270101180250 +0630" channel="CCTV13.cn@SD">
+    <title>新闻联播</title>
   </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="CNBCEurope.uk@SD">
     <title>Fast Money Halftime Report</title>
@@ -794,31 +724,35 @@
 <programme start="20270101093000 +0630" stop="20270101103000 +0630" channel="CNBCEurope.uk@SD">
     <title>Fast Money</title>
   </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="CNN.us@SD">
-    <title>Anderson Cooper 360°</title>
-    <category>News</category>
+<programme start="20270101103000 +0630" stop="20270101110000 +0630" channel="CNBCEurope.uk@SD">
+    <title>Managing Middle East</title>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230173000 +0630" channel="CNN.us@SD">
-    <title>CNN Headline Express</title>
+<programme start="20270101110000 +0630" stop="20270101113000 +0630" channel="CNBCEurope.uk@SD">
+    <title>Managing Middle East</title>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230183000 +0630" channel="CNN.us@SD">
-    <title>CNN This Morning</title>
-    <category>Talk &amp; Interview</category>
+<programme start="20270101113000 +0630" stop="20270101123000 +0630" channel="CNBCEurope.uk@SD">
+    <title>American Greed</title>
   </programme>
-<programme start="20261230183000 +0630" stop="20261230193000 +0630" channel="CNN.us@SD">
-    <title>CNN News Central</title>
+<programme start="20270101123000 +0630" stop="20270101130000 +0630" channel="CNBCEurope.uk@SD">
+    <title>2027 Playbook</title>
   </programme>
-<programme start="20261230193000 +0630" stop="20261230203000 +0630" channel="CNN.us@SD">
-    <title>CNN News Central</title>
+<programme start="20270101130000 +0630" stop="20270101133000 +0630" channel="CNBCEurope.uk@SD">
+    <title>CNBC Explains</title>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230213000 +0630" channel="CNN.us@SD">
-    <title>CNN News Central</title>
+<programme start="20270101133000 +0630" stop="20270101140000 +0630" channel="CNBCEurope.uk@SD">
+    <title>Executive Decisions</title>
   </programme>
-<programme start="20261230213000 +0630" stop="20261230223000 +0630" channel="CNN.us@SD">
-    <title>The Situation Room</title>
+<programme start="20270101140000 +0630" stop="20270101143000 +0630" channel="CNBCEurope.uk@SD">
+    <title>Executive Decisions</title>
   </programme>
-<programme start="20261230223000 +0630" stop="20261230233000 +0630" channel="CNN.us@SD">
-    <title>The Situation Room</title>
+<programme start="20270101143000 +0630" stop="20270101150000 +0630" channel="CNBCEurope.uk@SD">
+    <title>CNBC on Assignment</title>
+  </programme>
+<programme start="20270101150000 +0630" stop="20270101153000 +0630" channel="CNBCEurope.uk@SD">
+    <title>CNBC Meets</title>
+  </programme>
+<programme start="20270101153000 +0630" stop="20270101160000 +0630" channel="CNBCEurope.uk@SD">
+    <title>Executive Decisions</title>
   </programme>
 <programme start="20261230233000 +0630" stop="20261231003000 +0630" channel="CNN.us@SD">
     <title>Inside Politics with Dana Bash</title>
@@ -896,53 +830,14 @@
 <programme start="20270101073000 +0630" stop="20270101120000 +0630" channel="CNN.us@SD">
     <title>CNN New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen</title>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="SkyNews.ie@SD">
-    <title>Mornings</title>
+<programme start="20270101120000 +0630" stop="20270101133500 +0630" channel="CNN.us@SD">
+    <title>CNN New Year&apos;s Eve Live</title>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
+<programme start="20270101133500 +0630" stop="20270101150000 +0630" channel="CNN.us@SD">
+    <title>CNN New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen</title>
   </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230200000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230220000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="SkyNews.ie@SD">
-    <title>Sky News Today</title>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="SkyNews.ie@SD">
-    <title>The News Hour</title>
+<programme start="20270101150000 +0630" stop="20270101163500 +0630" channel="CNN.us@SD">
+    <title>CNN New Year&apos;s Eve Live</title>
   </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="SkyNews.ie@SD">
     <title>The News Hour</title>
@@ -1103,51 +998,6 @@
 <programme start="20270101060000 +0630" stop="20270101063000 +0630" channel="SkyNews.ie@SD">
     <title>Happy New Year</title>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="CNAInternational.sg@SD">
-    <title>In Search of Heat S2</title>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="CNAInternational.sg@SD">
-    <title>Asia Now</title>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="CNAInternational.sg@SD">
-    <title>Call Us Wunderkind</title>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230173200 +0630" channel="CNAInternational.sg@SD">
-    <title>Headline News</title>
-  </programme>
-<programme start="20261230173200 +0630" stop="20261230183000 +0630" channel="CNAInternational.sg@SD">
-    <title>Limitless S2</title>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="CNAInternational.sg@SD">
-    <title>Asia Tonight</title>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="CNAInternational.sg@SD">
-    <title>Resource Rebels</title>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230193200 +0630" channel="CNAInternational.sg@SD">
-    <title>Headline News</title>
-  </programme>
-<programme start="20261230193200 +0630" stop="20261230203000 +0630" channel="CNAInternational.sg@SD">
-    <title>Whos Driving Now?</title>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="CNAInternational.sg@SD">
-    <title>Singapore Tonight</title>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="CNAInternational.sg@SD">
-    <title>In Search of Heat S2</title>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230213300 +0630" channel="CNAInternational.sg@SD">
-    <title>Headline News</title>
-  </programme>
-<programme start="20261230213300 +0630" stop="20261230223000 +0630" channel="CNAInternational.sg@SD">
-    <title>The Year in Review 2026: Singapore</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230223300 +0630" channel="CNAInternational.sg@SD">
-    <title>Headline News</title>
-  </programme>
-<programme start="20261230223300 +0630" stop="20261230233000 +0630" channel="CNAInternational.sg@SD">
-    <title>Meet Me There S2</title>
-  </programme>
 <programme start="20261230233000 +0630" stop="20261231003000 +0630" channel="CNAInternational.sg@SD">
     <title>Limitless S2</title>
   </programme>
@@ -1304,50 +1154,6 @@
 <programme start="20270101033000 +0630" stop="20270101040000 +0630" channel="CNAInternational.sg@SD">
     <title>Insight</title>
   </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Roundup</title>
-    <desc>The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.</desc>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Mornings</title>
-    <desc>CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.</desc>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230203000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS Mornings</title>
-    <desc>Hosts Gayle King, Norah O&apos;Donnell and Nate Burleson set out to unite CBS&apos; morning landscape with their lively and original reporting on international news stories during the weekday program&apos;s first hour, while expanding on feature reporting during the second hour with live interviews as well as in-depth pieces, covering topics from news, sports, climate and technology to race, health, parenting and personal finance. The team broadcasts from a new state-of-the-art studio in New York&apos;s Times Square.</desc>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230213000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News 24/7</title>
-    <desc>Coverage, reporting and storytelling from CBS News and Stations; a look at how news coverage comes together.</desc>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230223000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Latest Headlines</title>
-    <desc>The latest headlines and top stories from CBS News.</desc>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230233000 +0630" channel="CBSNews247.us@SD">
-    <title>CBS News Latest Headlines</title>
-    <desc>The latest headlines and top stories from CBS News.</desc>
-  </programme>
 <programme start="20261230233000 +0630" stop="20261231003000 +0630" channel="CBSNews247.us@SD">
     <title>CBS News Latest Headlines</title>
     <desc>The latest headlines and top stories from CBS News.</desc>
@@ -1488,34 +1294,6 @@
     <title>48 Hours</title>
     <desc>&quot;48 Hours&quot; investigates the most intriguing crime and justice cases that touch on all areas of the human experience, including greed and passion.</desc>
   </programme>
-<programme start="20261230153000 +0630" stop="20261230163000 +0630" channel="YahooFinance.us@SD">
-    <title>Deirdre Bosa Live</title>
-    <desc>Veteran business journalist Deirdre Bosa brings us to the market close with an update to all the top headlines</desc>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="YahooFinance.us@SD">
-    <title>Sozzi Unleashed</title>
-    <desc>Executive Editor Brian Sozzi delivers sharp takes and interviews on the biggest stories shaping business.</desc>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="YahooFinance.us@SD">
-    <title>Power Players with Brian Sozzi</title>
-    <desc>Power Players with Brian Sozzi goes beyond titles, revealing the human side of industry titans.</desc>
-  </programme>
-<programme start="20261230200000 +0630" stop="20261230210000 +0630" channel="YahooFinance.us@SD">
-    <title>The 8:30</title>
-    <desc>The day’s biggest market drivers and what investors need to know ahead of the opening bell.</desc>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="YahooFinance.us@SD">
-    <title>Sozzi Unleashed</title>
-    <desc>Executive Editor Brian Sozzi delivers sharp takes and interviews on the biggest stories shaping business.</desc>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230230000 +0630" channel="YahooFinance.us@SD">
-    <title>The 8:30</title>
-    <desc>The day’s biggest market drivers and what investors need to know ahead of the opening bell.</desc>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="YahooFinance.us@SD">
-    <title>Power Players with Brian Sozzi</title>
-    <desc>Power Players with Brian Sozzi goes beyond titles, revealing the human side of industry titans.</desc>
-  </programme>
 <programme start="20261231000000 +0630" stop="20261231010000 +0630" channel="YahooFinance.us@SD">
     <title>Market Hang</title>
     <desc>An unscripted midday conversation, reacting to the trading day in real time and developments that move markets</desc>
@@ -1647,54 +1425,6 @@
 <programme start="20270101033000 +0630" stop="20270101043000 +0630" channel="YahooFinance.us@SD">
     <title>Deirdre Bosa Live</title>
     <desc>Veteran business journalist Deirdre Bosa brings us to the market close with an update to all the top headlines</desc>
-  </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="BBCNews.uk@Europe">
-    <title>Nobel Minds</title>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="BBCNews.uk@Europe">
-    <title>The President&apos;s Path</title>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="BBCNews.uk@Europe">
-    <title>Talking Movies</title>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230200000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="BBCNews.uk@Europe">
-    <title>On The Front Line</title>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="BBCNews.uk@Europe">
-    <title>Review</title>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230220000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="BBCNews.uk@Europe">
-    <title>Review</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="BBCNews.uk@Europe">
-    <title>Talking Movies</title>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="BBCNews.uk@Europe">
-    <title>BBC News</title>
   </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="BBCNews.uk@Europe">
     <title>Focus on Africa</title>
@@ -1894,71 +1624,41 @@
 <programme start="20270101093000 +0630" stop="20270101100000 +0630" channel="BBCNews.uk@Europe">
     <title>Newsday</title>
   </programme>
-<programme start="20261230184500 +0630" stop="20261230190000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Biz Stream</title>
+<programme start="20270101100000 +0630" stop="20270101103000 +0630" channel="BBCNews.uk@Europe">
+    <title>Clive Myrie&apos;s African Adventure</title>
   </programme>
-<programme start="20261230190000 +0630" stop="20261230191500 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Direct Talk</title>
+<programme start="20270101103000 +0630" stop="20270101110000 +0630" channel="BBCNews.uk@Europe">
+    <title>Newsday</title>
   </programme>
-<programme start="20261230191500 +0630" stop="20261230193000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Japan&apos;s Top Inventions</title>
+<programme start="20270101110000 +0630" stop="20270101113000 +0630" channel="BBCNews.uk@Europe">
+    <title>Adventures in Conservation: Snow Leopards</title>
   </programme>
-<programme start="20261230193000 +0630" stop="20261230194000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>NHK Newsline</title>
+<programme start="20270101113000 +0630" stop="20270101120000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
-<programme start="20261230194000 +0630" stop="20261230195500 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>The World Heritage Sites in Japan</title>
+<programme start="20270101120000 +0630" stop="20270101123000 +0630" channel="BBCNews.uk@Europe">
+    <title>TechXplore</title>
   </programme>
-<programme start="20261230195500 +0630" stop="20261230200000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Japan From Above: Up Close</title>
+<programme start="20270101123000 +0630" stop="20270101130000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Frontrunners</title>
+<programme start="20270101130000 +0630" stop="20270101133000 +0630" channel="BBCNews.uk@Europe">
+    <title>Talking Movies</title>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230204000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>NHK Newsline</title>
+<programme start="20270101133000 +0630" stop="20270101140000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
-<programme start="20261230204000 +0630" stop="20261230210000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>My Street Piano</title>
+<programme start="20270101140000 +0630" stop="20270101143000 +0630" channel="BBCNews.uk@Europe">
+    <title>Baby Brain: What&apos;s Really Going On?</title>
   </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Trails to Oishii Tokyo</title>
+<programme start="20270101143000 +0630" stop="20270101150000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
-<programme start="20261230213000 +0630" stop="20261230214000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>NHK Newsline</title>
+<programme start="20270101150000 +0630" stop="20270101153000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
-<programme start="20261230214000 +0630" stop="20261230215000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>MATSURI: The Heartbeat of Japan</title>
-  </programme>
-<programme start="20261230215000 +0630" stop="20261230220000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Nun&apos;s Seasonal Calendar</title>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Dive in Tokyo</title>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230224000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>NHK Newsline</title>
-  </programme>
-<programme start="20261230224000 +0630" stop="20261230225500 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Cinematic Journey</title>
-  </programme>
-<programme start="20261230225500 +0630" stop="20261230230000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Ramen Japan</title>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>The Garden Way</title>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261230234000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>NHK Newsline</title>
-  </programme>
-<programme start="20261230234000 +0630" stop="20261230235000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Century Signboards</title>
-  </programme>
-<programme start="20261230235000 +0630" stop="20261231000000 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Trails to Oishii Tokyo</title>
-  </programme>
-<programme start="20261231000000 +0630" stop="20261231001500 +0630" channel="NHKWorldJapan.jp@SD">
-    <title>Direct Talk</title>
+<programme start="20270101153000 +0630" stop="20270101160000 +0630" channel="BBCNews.uk@Europe">
+    <title>BBC News</title>
   </programme>
 <programme start="20261231001500 +0630" stop="20261231003000 +0630" channel="NHKWorldJapan.jp@SD">
     <title>Japan&apos;s Top Inventions</title>
@@ -2263,86 +1963,6 @@
 <programme start="20270101005800 +0630" stop="20270101011300 +0630" channel="NHKWorldJapan.jp@SD">
     <title>Direct Talk</title>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230200000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230200000 +0630" stop="20261230203000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230220000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="BloombergTV.us@Plus">
-    <title>Bloomberg</title>
-    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
-  </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
@@ -2401,127 +2021,157 @@
 <programme start="20261231053000 +0630" stop="20261231060000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231060000 +0630" stop="20261231063000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231063000 +0630" stop="20261231070000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231070000 +0630" stop="20261231073000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231073000 +0630" stop="20261231080000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231080000 +0630" stop="20261231083000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231083000 +0630" stop="20261231090000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231090000 +0630" stop="20261231093000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231093000 +0630" stop="20261231100000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231100000 +0630" stop="20261231103000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231103000 +0630" stop="20261231110000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231110000 +0630" stop="20261231113000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231113000 +0630" stop="20261231120000 +0630" channel="BloombergTV.us@Plus">
     <title>Bloomberg</title>
     <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="AlJazeera.qa@English">
-    <title>Al Jazeera Untangles</title>
-    <desc>We&apos;re constantly online, but more disconnected than ever.</desc>
-    <category>News</category>
+<programme start="20261231120000 +0630" stop="20261231123000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230173000 +0630" channel="AlJazeera.qa@English">
-    <title>Newshour</title>
-    <desc>Latest news and in-depth analysis from around the world.</desc>
-    <category>News</category>
+<programme start="20261231123000 +0630" stop="20261231130000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="AlJazeera.qa@English">
-    <title>News Live</title>
-    <desc>Up-to-date news and analysis from around the world.</desc>
-    <category>News</category>
+<programme start="20261231130000 +0630" stop="20261231133000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="AlJazeera.qa@English">
-    <title>Inside Story</title>
-    <desc>Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-    <category>News</category>
+<programme start="20261231133000 +0630" stop="20261231140000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230183000 +0630" stop="20261230193000 +0630" channel="AlJazeera.qa@English">
-    <title>Al Jazeera World</title>
-    <desc>How does a war sound? A Palestinian sound engineer from Gaza examines the conflict and interprets the genocide through his own world of the sounds of the Strip.</desc>
-    <category>News</category>
+<programme start="20261231140000 +0630" stop="20261231143000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230193000 +0630" stop="20261230203000 +0630" channel="AlJazeera.qa@English">
-    <title>NEWSHOUR: The World Now</title>
-    <desc>A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
-    <category>News</category>
+<programme start="20261231143000 +0630" stop="20261231150000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230210000 +0630" channel="AlJazeera.qa@English">
-    <title>News Live</title>
-    <desc>Up-to-date news and analysis from around the world.</desc>
-    <category>News</category>
+<programme start="20261231150000 +0630" stop="20261231153000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="AlJazeera.qa@English">
-    <title>Talk to Al Jazeera</title>
-    <desc>Greece struggles to cope with migrant arrivals, and calls on EU to reform.</desc>
-    <category>News</category>
+<programme start="20261231153000 +0630" stop="20261231160000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230213000 +0630" stop="20261230223000 +0630" channel="AlJazeera.qa@English">
-    <title>NEWSHOUR: The Wider Story</title>
-    <desc>A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
-    <category>News</category>
+<programme start="20261231160000 +0630" stop="20261231163000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="AlJazeera.qa@English">
-    <title>News Live</title>
-    <desc>Up-to-date news and analysis from around the world.</desc>
-    <category>News</category>
+<programme start="20261231163000 +0630" stop="20261231170000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="AlJazeera.qa@English">
-    <title>Dying Earth</title>
-    <desc>A look at the environmental challenges for those fighting to save the vital eco-systems of Costa Rica&apos;s oceans.</desc>
-    <category>Documentary</category>
+<programme start="20261231170000 +0630" stop="20261231173000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="AlJazeera.qa@English">
-    <title>NEWS 30min: Lives in Focus</title>
-    <desc>A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
-    <category>News</category>
+<programme start="20261231173000 +0630" stop="20261231180000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231180000 +0630" stop="20261231183000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231183000 +0630" stop="20261231190000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231190000 +0630" stop="20261231193000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231193000 +0630" stop="20261231200000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231200000 +0630" stop="20261231203000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231203000 +0630" stop="20261231210000 +0630" channel="BloombergTV.us@Plus">
+    <title>Bloomberg</title>
+    <desc>Bloomberg TV is a live 24-hour global business and financial news channel covering the business world’s most important stories.</desc>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="AlJazeera.qa@English">
     <title>Inside Story</title>
@@ -2778,29 +2428,74 @@
     <desc>Up-to-date news and analysis from around the world.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230143000 +0630" stop="20261230163000 +0630" channel="ReutersTV.us@SD">
-    <title>Reuters Morning News</title>
-    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+<programme start="20270101100000 +0630" stop="20270101103000 +0630" channel="AlJazeera.qa@English">
+    <title>People and Power</title>
+    <desc>Pervasive, persistent, and poisonous: How one American company helped pollute the world with Forever Chemicals.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230173000 +0630" channel="ReutersTV.us@SD">
-    <title>Reuters Morning News</title>
-    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+<programme start="20270101103000 +0630" stop="20270101110000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230183000 +0630" channel="ReutersTV.us@SD">
-    <title>Reuters Morning News</title>
-    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+<programme start="20270101110000 +0630" stop="20270101113000 +0630" channel="AlJazeera.qa@English">
+    <title>Dying Earth</title>
+    <desc>A look at the environmental challenges for those fighting to save the vital eco-systems of Costa Rica&apos;s oceans.</desc>
+    <category>Documentary</category>
+  </programme>
+<programme start="20270101113000 +0630" stop="20270101120000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230183000 +0630" stop="20261230203000 +0630" channel="ReutersTV.us@SD">
-    <title>Reuters Morning News</title>
-    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+<programme start="20270101120000 +0630" stop="20270101123000 +0630" channel="AlJazeera.qa@English">
+    <title>Inside Story</title>
+    <desc>Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230223000 +0630" channel="ReutersTV.us@SD">
-    <title>Reuters Morning News</title>
-    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+<programme start="20270101123000 +0630" stop="20270101130000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101130000 +0630" stop="20270101133000 +0630" channel="AlJazeera.qa@English">
+    <title>Witness</title>
+    <desc>40 years after the Chernobyl disaster, amid Russia&apos;s war on Ukraine, a man returns to the Exclusion Zone in a race to preserve a disappearing culture.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101133000 +0630" stop="20270101143000 +0630" channel="AlJazeera.qa@English">
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101143000 +0630" stop="20270101150000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101150000 +0630" stop="20270101153000 +0630" channel="AlJazeera.qa@English">
+    <title>Al Jazeera Explains</title>
+    <desc>As wars, rivalries and shifting alliances test the global order, Al Jazeera explains what 2026 revealed about power and what could redefine it in 2027.</desc>
+    <category>Documentary</category>
+  </programme>
+<programme start="20270101153000 +0630" stop="20270101160000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101160000 +0630" stop="20270101163000 +0630" channel="AlJazeera.qa@English">
+    <title>101 East</title>
+    <desc>101 East investigates how China&apos;s craze for a spiky, pungent fruit, is fuelling profits and also environmental and land disputes in Southeast Asia.</desc>
+    <category>Documentary</category>
+  </programme>
+<programme start="20270101163000 +0630" stop="20270101173000 +0630" channel="AlJazeera.qa@English">
+    <title>Newshour</title>
+    <desc>Latest news and in-depth analysis from around the world.</desc>
+    <category>News</category>
+  </programme>
+<programme start="20270101173000 +0630" stop="20270101180000 +0630" channel="AlJazeera.qa@English">
+    <title>News Live</title>
+    <desc>Up-to-date news and analysis from around the world.</desc>
     <category>News</category>
   </programme>
 <programme start="20261230223000 +0630" stop="20261231003000 +0630" channel="ReutersTV.us@SD">
@@ -2898,25 +2593,30 @@
     <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
     <category>News</category>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="BloombergTV.us@US">
-    <title>Hamid Karzai</title>
-    <desc>Hamid Karzai, former president of Afghanistan</desc>
+<programme start="20270101103000 +0630" stop="20270101123000 +0630" channel="ReutersTV.us@SD">
+    <title>Reuters Evening News</title>
+    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+    <category>News</category>
   </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="BloombergTV.us@US">
-    <title>Episode 1</title>
-    <desc>Bloomberg Screentime brings together Hollywood&apos;s biggest names to explore how streaming, creators, consolidation and AI are reshaping the entertainment industry.</desc>
+<programme start="20270101123000 +0630" stop="20270101143000 +0630" channel="ReutersTV.us@SD">
+    <title>Reuters Evening News</title>
+    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+    <category>News</category>
   </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="BloombergTV.us@US">
-    <title>Episode 1</title>
-    <desc>Bloomberg&apos;s Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance. This special Bloomberg program highlights the event&apos;s biggest interviews and panels, as guests debate the future of investing, banking, the role of women as consumers, owners, and CEOs, and the massive reallocation of capital from traditional business to AI.</desc>
+<programme start="20270101143000 +0630" stop="20270101163000 +0630" channel="ReutersTV.us@SD">
+    <title>Reuters Morning News</title>
+    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+    <category>News</category>
   </programme>
-<programme start="20261230173000 +0630" stop="20261230203000 +0630" channel="BloombergTV.us@US">
-    <title>Episode 1</title>
-    <desc>Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern have the economy and global markets &quot;under surveillance&quot;. Their daily conversations with leaders and decision makers from Wall Street to Washington and beyond cover the latest in business, investment, and geopolitics. No other program better positions investors and executives for the trading day.</desc>
+<programme start="20270101163000 +0630" stop="20270101173000 +0630" channel="ReutersTV.us@SD">
+    <title>Reuters Morning News</title>
+    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+    <category>News</category>
   </programme>
-<programme start="20261230203000 +0630" stop="20261230233000 +0630" channel="BloombergTV.us@US">
-    <title>Episode 1</title>
-    <desc>Bloomberg Markets is focused on bringing you the most important global business and breaking markets news and information as it happens.</desc>
+<programme start="20270101173000 +0630" stop="20270101183000 +0630" channel="ReutersTV.us@SD">
+    <title>Reuters Morning News</title>
+    <desc>Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+    <category>News</category>
   </programme>
 <programme start="20261230233000 +0630" stop="20261231013000 +0630" channel="BloombergTV.us@US">
     <title>Episode 1</title>
@@ -3053,130 +2753,6 @@
 <programme start="20270101053000 +0630" stop="20270101063000 +0630" channel="BloombergTV.us@US">
     <title>How Fans Are Taking Power in the Sports Media Business</title>
     <desc>Fans used to call into sports radio. Now they’re building media companies of their own. CP, founder and CEO of Knicks Fan TV, Rebecca Chasen of Knicks Film School, and Shaun of The Knicks Wall join Ian Schafer to explore how independent creators are turning sports fandom into audiences, influence, and revenue—and changing who holds power in sports media. Using the Knicks as a case study, they unpack the business behind live shows, sponsorships, merchandise, and fan events; why direct relationships with audiences give creators an advantage; and what it takes to grow a community into a company. As the lines between fan, creator, and insider blur, what can traditional networks learn from the people building outside them?</desc>
-  </programme>
-<programme start="20261230161200 +0630" stop="20261230163000 +0630" channel="France24.fr@English">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230164500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230164500 +0630" stop="20261230170000 +0630" channel="France24.fr@English">
-    <title>Reporters</title>
-    <desc>International in-depth reports from the France 24 teams and senior reporters around the world.</desc>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230171500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230171500 +0630" stop="20261230173000 +0630" channel="France24.fr@English">
-    <title>French Connections Plus</title>
-    <desc>A quirky insider&apos;s guide to understanding France and the French, from the ridiculous to the sublime.</desc>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230174500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230174500 +0630" stop="20261230180000 +0630" channel="France24.fr@English">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world&apos;s art, food and fashion capital, Paris.</desc>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230181500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230181500 +0630" stop="20261230182200 +0630" channel="France24.fr@English">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-<programme start="20261230182200 +0630" stop="20261230183000 +0630" channel="France24.fr@English">
-    <title>Sports</title>
-    <desc>A summary of world sports news of the day, both on and off the pitch.</desc>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230194400 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230194400 +0630" stop="20261230200000 +0630" channel="France24.fr@English">
-    <title>Revisited</title>
-    <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
-  </programme>
-<programme start="20261230200000 +0630" stop="20261230201300 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230201300 +0630" stop="20261230203000 +0630" channel="France24.fr@English">
-    <title>Paris des Arts</title>
-    <desc>See Paris through the eyes of an artist for a cultural insight into their favourite haunts</desc>
-  </programme>
-<programme start="20261230203000 +0630" stop="20261230204500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230204500 +0630" stop="20261230205100 +0630" channel="France24.fr@English">
-    <title>Entre Nous</title>
-    <desc>From social norms, to what is making headlines in France, join us for an in-depth look at society.</desc>
-  </programme>
-<programme start="20261230205100 +0630" stop="20261230210000 +0630" channel="France24.fr@English">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230211500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230211500 +0630" stop="20261230213000 +0630" channel="France24.fr@English">
-    <title>France In Focus</title>
-    <desc>An in-depth look at the political and social events shaping France.</desc>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230214500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230214500 +0630" stop="20261230220000 +0630" channel="France24.fr@English">
-    <title>The 51 Percent</title>
-    <desc>A programme about the women reshaping our world.</desc>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230221600 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230221600 +0630" stop="20261230223000 +0630" channel="France24.fr@English">
-    <title>Entr</title>
-    <desc>ENTR, a unique show made by young journalists from all over Europe</desc>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230224500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230224500 +0630" stop="20261230230000 +0630" channel="France24.fr@English">
-    <title>Arts24</title>
-    <desc>Daily international culture news from the world&apos;s art, food and fashion capital, Paris.</desc>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230231500 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-<programme start="20261230231500 +0630" stop="20261230232200 +0630" channel="France24.fr@English">
-    <title>Focus</title>
-    <desc>Exclusive reports from France 24 correspondents around the world.</desc>
-  </programme>
-<programme start="20261230232200 +0630" stop="20261230233000 +0630" channel="France24.fr@English">
-    <title>French Connections</title>
-    <desc>A quirky, insider&apos;s guide to understanding France and the French, from the sublime to the ridiculous.</desc>
-  </programme>
-<programme start="20261230233000 +0630" stop="20261231000000 +0630" channel="France24.fr@English">
-    <title>News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
   </programme>
 <programme start="20261231000000 +0630" stop="20261231003000 +0630" channel="France24.fr@English">
     <title>News</title>
@@ -3658,139 +3234,134 @@
     <title>Revisited</title>
     <desc>France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
   </programme>
-<programme start="20261230160000 +0630" stop="20261230163000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230163000 +0630" stop="20261230170000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230170000 +0630" stop="20261230173000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230173000 +0630" stop="20261230180000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230180000 +0630" stop="20261230183000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230183000 +0630" stop="20261230190000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Good Morning America First Look</title>
-    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
-    <category>News</category>
-  </programme>
-<programme start="20261230190000 +0630" stop="20261230193000 +0630" channel="ABCNewsLive.us@SD">
-    <title>Start Here</title>
-    <desc>Hosted by Brad Mielke, the video version of ABC News&apos; daily podcast dives straight to the heart of the stories that are driving national conversations.</desc>
-    <category>News</category>
-  </programme>
-<programme start="20261230193000 +0630" stop="20261230210000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230210000 +0630" stop="20261230213000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230213000 +0630" stop="20261230220000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230220000 +0630" stop="20261230223000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230223000 +0630" stop="20261230230000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
-<programme start="20261230230000 +0630" stop="20261230233000 +0630" channel="ABCNewsLive.us@SD">
-    <title>ABC News Live First</title>
-    <desc>The latest headlines, compelling stories, interviews and roundtable discussions.</desc>
-    <category>Series</category>
-  </programme>
 <programme start="20261230233000 +0630" stop="20261231010000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231010000 +0630" stop="20261231013000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231013000 +0630" stop="20261231020000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231020000 +0630" stop="20261231023000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231023000 +0630" stop="20261231030000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231030000 +0630" stop="20261231033000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live</title>
     <desc>Breaking news, top stories, live interviews, press conferences and the best video from around the country and the world.</desc>
-    <category>Series</category>
+    <category>News</category>
   </programme>
 <programme start="20261231033000 +0630" stop="20261231063000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC News Live Reports</title>
     <desc>24/7 coverage of breaking news and live events.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231063000 +0630" stop="20261231080000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABCNL Prime With Linsey Davis</title>
     <desc>Providing prime-time context and analysis of the day&apos;s top stories, as well as in-depth reporting and storytelling from around the country and the globe.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231080000 +0630" stop="20261231083000 +0630" channel="ABCNewsLive.us@SD">
     <title>Collapse: The Forgotten Mines Under America</title>
     <desc>ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231083000 +0630" stop="20261231093000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABCNL Prime With Linsey Davis</title>
     <desc>Providing prime-time context and analysis of the day&apos;s top stories, as well as in-depth reporting and storytelling from around the country and the globe.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231093000 +0630" stop="20261231100000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC World News Tonight With David Muir</title>
     <desc>Delivering the news that matters most.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231100000 +0630" stop="20261231110000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABCNL Prime With Linsey Davis</title>
     <desc>Providing prime-time context and analysis of the day&apos;s top stories, as well as in-depth reporting and storytelling from around the country and the globe.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231110000 +0630" stop="20261231113000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABC World News Tonight With David Muir</title>
     <desc>Delivering the news that matters most.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
 <programme start="20261231113000 +0630" stop="20261231120000 +0630" channel="ABCNewsLive.us@SD">
     <title>ABCNL Prime With Linsey Davis</title>
     <desc>Providing prime-time context and analysis of the day&apos;s top stories, as well as in-depth reporting and storytelling from around the country and the globe.</desc>
-    <category>Series</category>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231120000 +0630" stop="20261231123000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Tonight With David Muir</title>
+    <desc>Delivering the news that matters most.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231123000 +0630" stop="20261231130000 +0630" channel="ABCNewsLive.us@SD">
+    <title>Nightline</title>
+    <desc>In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231130000 +0630" stop="20261231133000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Tonight With David Muir</title>
+    <desc>Delivering the news that matters most.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231133000 +0630" stop="20261231140000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Now</title>
+    <desc>Overnight breaking news, weather, politics, and the stories and video people will be talking about.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231140000 +0630" stop="20261231143000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Now</title>
+    <desc>Overnight breaking news, weather, politics, and the stories and video people will be talking about.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231143000 +0630" stop="20261231150000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Now</title>
+    <desc>Overnight breaking news, weather, politics, and the stories and video people will be talking about.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231150000 +0630" stop="20261231153000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC World News Now</title>
+    <desc>Overnight breaking news, weather, politics, and the stories and video people will be talking about.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231153000 +0630" stop="20261231160000 +0630" channel="ABCNewsLive.us@SD">
+    <title>Good Morning America First Look</title>
+    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231160000 +0630" stop="20261231163000 +0630" channel="ABCNewsLive.us@SD">
+    <title>Good Morning America First Look</title>
+    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231163000 +0630" stop="20261231170000 +0630" channel="ABCNewsLive.us@SD">
+    <title>Good Morning America First Look</title>
+    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231170000 +0630" stop="20261231173000 +0630" channel="ABCNewsLive.us@SD">
+    <title>Good Morning America First Look</title>
+    <desc>ABC&apos;s &quot;Good Morning America First Look&quot; brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.</desc>
+    <category>News &amp; Information</category>
+  </programme>
+<programme start="20261231173000 +0630" stop="20261231233000 +0630" channel="ABCNewsLive.us@SD">
+    <title>ABC News Live: New Year&apos;s Eve Around the World 2027</title>
+    <desc>ABC News Live is ABC News’ award-winning 24/7 streaming news channel with live coverage as news breaks, up-to- the-minute reports, powerful interviews and special features produced by world-class storytellers.</desc>
+    <category>News &amp; Information</category>
   </programme>
 </tv>
